@@ -23,7 +23,7 @@ node fixdevcontainer.js [file]            # run locally; the default file is .de
 ```
 
 Node.js is pinned in `.node-version` and pnpm in `package.json`.
-CI (`.github/workflows/nodejs-ci-pnpm.yml`, reusable workflow from `book000/templates`) runs the scripts present in `package.json` plus depcheck, so keep dependencies clean. `.depcheckrc.json` ignores `jest`.
+CI (`.github/workflows/nodejs-ci-pnpm.yml`, reusable workflow from `book000/templates`) runs the scripts present in `package.json` plus depcheck, so keep dependencies clean.
 
 ## Structure
 

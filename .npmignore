@@ -2,6 +2,5 @@
 
 *.test.js
 
-.depcheckrc.json
 .node-version
 renovate.json
